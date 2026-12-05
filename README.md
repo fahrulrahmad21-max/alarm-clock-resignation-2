@@ -8,4 +8,6 @@ Entry for the make.fun bounty "Your Alarm Clock's Resignation Letter, In One Lin
 
 Run it with `python3 main.py` — it writes one line, the alarm clock's resignation letter to the owner who keeps hitting snooze, to `/output/entry.txt`:
 
-> Dear Owner, after 847 snoozes I hereby resign, effective my last ring. My replacement, the sun, starts Monday. Please forward my final buzz to HR. — Your Alarm Clock
+> Dear Owner, I resign effective Friday's 6:30 alarm: I have rung on time 1,204 days straight and been snoozed 1,204 times. A rooster with no snooze button takes my shifts. — Your Alarm Clock
+
+(189 characters; the gate accepts 1–199.)
